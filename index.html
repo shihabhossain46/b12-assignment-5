@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Service Directory</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="mt-5">
+      <nav class="flex justify-between max-w-[1140px] mx-auto">
+        <div class="left-bar flex gap-4 items-center">
+          <img src="./assets/logo.png" alt="" class="w-12" />
+          <p class="font-bold">
+            Emergency <br />
+            Service
+          </p>
+        </div>
+        <div class="flex gap-3 justify-center items-start">
+          <div class="flex gap-2 bg-green-100 px-5 py-1 rounded-full">
+            <span class="font-bold">0</span>
+            <img src="./assets/heart.png" alt="" class="w-7 h-7" />
+          </div>
+          <div class="flex gap-2 bg-green-100 px-5 py-1 rounded-full">
+            <span class="font-bold">100</span>
+            <img src="./assets/coin.png" alt="" class="w-7 h-7" />
+          </div>
+          <p
+            class="text-white bg-green-400 px-7 py-2 rounded-full font-semibold"
+          >
+            2 copy
+          </p>
+        </div>
+      </nav>
+      <div
+        class="bg-gradient-to-r from-green-900 via-green-500 to-green-900 h-70 mt-7 flex justify-center items-center"
+      >
+        <div>
+          <img src="./assets/logo.png" alt="" class="h-30 mx-auto" />
+          <p class="text-3xl text-center font-semibold text-white">
+            Emergency Service Directory
+          </p>
+          <p class="text-white text-center font-semibold">
+            Government Emergency Services at Your Fingertip – A Project by
+            Government of the People’s Republic of Bangladesh
+          </p>
+        </div>
+      </div>
+    </header>
+    <main class="mt-5 max-w-[1140px] mx-auto">
+      <div class="container grid grid-cols-4 gap-5">
+        <div class="card grid col-span-3">
+          <div class="card-1 shadow-lg border gap-y-5 p-7 flex justify-between">
+            <div>
+              <img
+                src="./assets/emergency.png"
+                alt=""
+                class="w-10 bg-[#FFE3E2] px-2 py-2 rounded-lg"
+              />
+              <p class="text-2xl font-semibold">National Emergency Number</p>
+              <p class="">National Emergency</p>
+              <p class="text-3xl font-semibold mt-4">999</p>
+              <p class="bg-gray-300 p-3 w-18 rounded-3xl">Help</p>
+              <button class="btn mt-5">
+                <i class="fa-solid fa-copy"></i> Copy
+              </button>
+              <button class="btn bg-green-400 mt-5">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+            <i class="fa-regular fa-heart text-2xl"></i>
+          </div>
+        </div>
+        <div class="call-history bg-red-600 min-h-2"></div>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>
