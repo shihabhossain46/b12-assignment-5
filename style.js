@@ -98,9 +98,12 @@ document.getElementById("hert-icon9").addEventListener("click", function (e) {
   loveDisplay.innerText = loveCountInt;
 });
 
+
+
 function getElement(id) {
   return document.getElementById(id);
 }
+
 getElement("card-contain").addEventListener("click", function (e) {
   if (e.target.className.includes("cart-btn")) {
     const coinCount = document.getElementById("coin-count").innerText;
@@ -113,43 +116,58 @@ getElement("card-contain").addEventListener("click", function (e) {
     getElement("coin-count").innerText = countFi;
 
     const cartButton = e.target;
-  const cardData =
-    cartButton.parentNode.parentNode.children[0].children[1].innerText;
-  const cardTitle =
-    cartButton.parentNode.parentNode.children[0].children[3].innerText;
+    const cardData =
+      cartButton.parentNode.parentNode.children[0].children[1].innerText;
+    const cardTitle =
+      cartButton.parentNode.parentNode.children[0].children[3].innerText;
 
-  const final = cardData + "\n" + cardTitle;
-  alert(final);
+    const final = cardData + "\n" + cardTitle;
+    alert(final);
 
     const historyData = e.target;
-    const historyName =  historyData.parentNode.parentNode.children[0].children[1].innerText;
-    const  historyNumber = historyData.parentNode.parentNode.children[0].children[3].innerText;
+    const historyName =
+      historyData.parentNode.parentNode.children[0].children[1].innerText;
+    const historyNumber =
+      historyData.parentNode.parentNode.children[0].children[3].innerText;
     let now = new Date();
     let time = now.toLocaleTimeString();
-    // console.log(historyName,historyNumber)
 
-     const callH = getElement("call-his");
+    const callH = getElement("call-his");
 
-     const newCart = document.createElement("div");
+    const newCart = document.createElement("div");
     newCart.innerHTML = `
-    <div class="bg-gray-200 rounded-xl flex flex-col p-4">
+    <div class="  bg-gray-200 rounded-xl flex gap-3 p-4">
                   <div class="">
                     <h2 class="font-bold">${historyName}</h2>
                     <h2 class="">${historyNumber} Tk</h2>
-                    <span> ${time}</span>
+                    
                   </div>
+                  <span> ${time}</span>
             </div>
     `;
 
-    
-
-
-   callH.append(newCart);
-
-
-
-
-
-
+    callH.append(newCart);
+    document.getElementById("clear-btn").addEventListener("click", function () {
+      e.preventDefault();
+      newCart.innerText = "";
+    });
   }
 });
+
+document.getElementById("card-contain").addEventListener("click", function (e) {
+  if (e.target.className.includes("copy-btn")) {
+    let countCop = document.getElementById("count-copy");
+    let copyCountint = parseInt(countCop.innerText);
+    copyCountint = copyCountint + 1;
+    countCop.innerText = copyCountint;
+
+    const numberClip = e.target.parentNode.parentNode.children[0].children[3].innerText;
+    
+    navigator.clipboard.writeText(numberClip)
+      .then(() => {
+        alert("Copied: " + numberClip);
+      });
+  }
+});
+
+
